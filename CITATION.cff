@@ -5,6 +5,7 @@ authors:
   - family-names: Zhang
     given-names: Qiwei
 version: 1.0.0
+doi: 10.5281/zenodo.24830703
 repository-code: https://github.com/wildfew/tammes-bound
 keywords:
   - Tammes problem
@@ -20,4 +21,5 @@ preferred-citation:
     - family-names: Zhang
       given-names: Qiwei
   year: 2026
-  url: https://github.com/wildfew/tammes-bound/releases/tag/v1.0.0
+  doi: 10.5281/zenodo.24830703
+  url: https://doi.org/10.5281/zenodo.24830703

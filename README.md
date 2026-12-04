@@ -4,6 +4,8 @@
 
 [Read the supplement (PDF)](PAPER_TAMMES_SUPPLEMENT.pdf) · [Download the supplement (PDF)](https://github.com/wildfew/tammes-bound/releases/download/v1.0.0/PAPER_TAMMES_SUPPLEMENT.pdf)
 
+[Cite on Zenodo · DOI 10.5281/zenodo.24830703](https://doi.org/10.5281/zenodo.24830703)
+
 The Tammes problem asks how far apart $N$ points can be placed on the unit sphere. The paper gives a power-law improvement of Fejes Tóth’s 1943 upper bound and shows how Gaussian curvature forces coordination defects in optimal surface packings.
 
 ## Main results
