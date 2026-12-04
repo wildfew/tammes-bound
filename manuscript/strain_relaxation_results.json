@@ -1,0 +1,421 @@
+{
+  "seed": 1947,
+  "replicates": 2,
+  "iterations": 35,
+  "sweeps": 2,
+  "min_spacing_over_theta": 0.25,
+  "max_cover_radius_over_theta": 2.0,
+  "trials": [
+    {
+      "theta": 0.2,
+      "replicate": 0,
+      "support": 297,
+      "initial_excess": 0.024048863797075742,
+      "final_excess": 0.015220852385006561,
+      "initial": {
+        "strain": 5.374797066298218,
+        "positive_vertices": 56,
+        "negative_vertices": 40,
+        "min_spacing_over_theta": 0.48852374400891335,
+        "cover_radius_over_theta": 1.2820511247453459
+      },
+      "final": {
+        "strain": 4.03541150459798,
+        "positive_vertices": 53,
+        "negative_vertices": 40,
+        "min_spacing_over_theta": 0.9248902941627121,
+        "cover_radius_over_theta": 1.0829230207929785
+      },
+      "accepted_strain": [
+        5.374797066298218,
+        4.594158996482927,
+        4.4434106271784115,
+        4.267033835714986,
+        4.234694348776639,
+        4.133644394571342,
+        4.111680460519159,
+        4.051938390027015,
+        4.049780700148432,
+        4.036149699356457,
+        4.03541150459798
+      ],
+      "evaluations": 377
+    },
+    {
+      "theta": 0.2,
+      "replicate": 1,
+      "support": 298,
+      "initial_excess": 0.0233327090831682,
+      "final_excess": 0.014724518120326463,
+      "initial": {
+        "strain": 5.209685304214104,
+        "positive_vertices": 44,
+        "negative_vertices": 32,
+        "min_spacing_over_theta": 0.5621793693973398,
+        "cover_radius_over_theta": 1.061470637980008
+      },
+      "final": {
+        "strain": 3.863121576119822,
+        "positive_vertices": 42,
+        "negative_vertices": 29,
+        "min_spacing_over_theta": 0.9926863799002605,
+        "cover_radius_over_theta": 1.2175710455748665
+      },
+      "accepted_strain": [
+        5.209685304214104,
+        4.298192769896974,
+        4.149248208142015,
+        4.003736358238832,
+        4.002736565482547,
+        3.9262232992032255,
+        3.920736039432114,
+        3.88053167471006,
+        3.876850853854242,
+        3.8644168661486122,
+        3.863121576119822
+      ],
+      "evaluations": 377
+    },
+    {
+      "theta": 0.12,
+      "replicate": 0,
+      "support": 874,
+      "initial_excess": 0.015476861894475072,
+      "final_excess": 0.010718738941132802,
+      "initial": {
+        "strain": 3.921801351065511,
+        "positive_vertices": 95,
+        "negative_vertices": 81,
+        "min_spacing_over_theta": 0.3071718787992377,
+        "cover_radius_over_theta": 1.1075777518845096
+      },
+      "final": {
+        "strain": 3.017368202202497,
+        "positive_vertices": 91,
+        "negative_vertices": 73,
+        "min_spacing_over_theta": 0.8617270677544386,
+        "cover_radius_over_theta": 0.956195634087969
+      },
+      "accepted_strain": [
+        3.921801351065511,
+        3.4899836619608746,
+        3.3838084077065744,
+        3.2101306084849686,
+        3.1687308235900242,
+        3.086008989822947,
+        3.0839500126158734,
+        3.0413021074485638,
+        3.0359514183267815,
+        3.024251269386622,
+        3.017368202202497
+      ],
+      "evaluations": 378
+    },
+    {
+      "theta": 0.12,
+      "replicate": 1,
+      "support": 874,
+      "initial_excess": 0.01447819584666292,
+      "final_excess": 0.010528523822148514,
+      "initial": {
+        "strain": 3.703254033143772,
+        "positive_vertices": 88,
+        "negative_vertices": 71,
+        "min_spacing_over_theta": 0.34823382125426916,
+        "cover_radius_over_theta": 1.153167707286165
+      },
+      "final": {
+        "strain": 2.9709068342838547,
+        "positive_vertices": 86,
+        "negative_vertices": 69,
+        "min_spacing_over_theta": 0.8882420328578639,
+        "cover_radius_over_theta": 0.9543414251486417
+      },
+      "accepted_strain": [
+        3.703254033143772,
+        3.2955912082804737,
+        3.231306499136216,
+        3.1023836591999396,
+        3.1016797127453053,
+        3.028300951189413,
+        3.026768451243319,
+        2.9872524518344012,
+        2.983574187259146,
+        2.9718838357274193,
+        2.9709068342838547
+      ],
+      "evaluations": 376
+    },
+    {
+      "theta": 0.075,
+      "replicate": 0,
+      "support": 2319,
+      "initial_excess": 0.01081137913492683,
+      "final_excess": 0.007808682069230452,
+      "initial": {
+        "strain": 2.861452189942597,
+        "positive_vertices": 143,
+        "negative_vertices": 125,
+        "min_spacing_over_theta": 0.34266451241560153,
+        "cover_radius_over_theta": 1.153787123468652
+      },
+      "final": {
+        "strain": 2.285249349829896,
+        "positive_vertices": 124,
+        "negative_vertices": 110,
+        "min_spacing_over_theta": 0.8823042302790446,
+        "cover_radius_over_theta": 0.9578925098860305
+      },
+      "accepted_strain": [
+        2.861452189942597,
+        2.628773060285292,
+        2.5648832758506868,
+        2.41891545505823,
+        2.4124909769214824,
+        2.339214466326174,
+        2.336767898899549,
+        2.298368925745523,
+        2.296656144032596,
+        2.2861793960766548,
+        2.285249349829896
+      ],
+      "evaluations": 377
+    },
+    {
+      "theta": 0.075,
+      "replicate": 1,
+      "support": 2334,
+      "initial_excess": 0.01073661443379581,
+      "final_excess": 0.007397826295871893,
+      "initial": {
+        "strain": 2.7828944860317,
+        "positive_vertices": 137,
+        "negative_vertices": 118,
+        "min_spacing_over_theta": 0.3416371192540095,
+        "cover_radius_over_theta": 1.2358916209354474
+      },
+      "final": {
+        "strain": 2.1715733427495847,
+        "positive_vertices": 121,
+        "negative_vertices": 107,
+        "min_spacing_over_theta": 0.8349023264234823,
+        "cover_radius_over_theta": 1.0008857687746406
+      },
+      "accepted_strain": [
+        2.7828944860317,
+        2.5248281035462417,
+        2.4622050466442333,
+        2.322698282043639,
+        2.321536985114486,
+        2.2386751440747066,
+        2.234881175946035,
+        2.1881216041779514,
+        2.1847184614070554,
+        2.1734457835398526,
+        2.1715733427495847
+      ],
+      "evaluations": 376
+    },
+    {
+      "theta": 0.047,
+      "replicate": 0,
+      "support": 6098,
+      "initial_excess": 0.008826905052891035,
+      "final_excess": 0.0059213533818690545,
+      "initial": {
+        "strain": 2.2714597507473284,
+        "positive_vertices": 313,
+        "negative_vertices": 292,
+        "min_spacing_over_theta": 0.3183213385937941,
+        "cover_radius_over_theta": 1.1488077586570953
+      },
+      "final": {
+        "strain": 1.717929184735756,
+        "positive_vertices": 264,
+        "negative_vertices": 242,
+        "min_spacing_over_theta": 0.3185917960026565,
+        "cover_radius_over_theta": 1.1031363995055588
+      },
+      "accepted_strain": [
+        2.2714597507473284,
+        2.1101187932196983,
+        2.0718295328556207,
+        1.9236132692052768,
+        1.8988281991588805,
+        1.8094037574113955,
+        1.800668276862388,
+        1.749958648367295,
+        1.7423272215560417,
+        1.7219216965927895,
+        1.717929184735756
+      ],
+      "evaluations": 375
+    },
+    {
+      "theta": 0.047,
+      "replicate": 1,
+      "support": 6066,
+      "initial_excess": 0.008522219081394083,
+      "final_excess": 0.006137556383360762,
+      "initial": {
+        "strain": 2.289659123608701,
+        "positive_vertices": 302,
+        "negative_vertices": 284,
+        "min_spacing_over_theta": 0.3351307804595258,
+        "cover_radius_over_theta": 1.1926744817573305
+      },
+      "final": {
+        "strain": 1.7953355275079625,
+        "positive_vertices": 239,
+        "negative_vertices": 218,
+        "min_spacing_over_theta": 0.31383316742812173,
+        "cover_radius_over_theta": 1.1555520155803103
+      },
+      "accepted_strain": [
+        2.289659123608701,
+        2.161630118418946,
+        2.117662631144351,
+        1.9771003882227522,
+        1.961531921506858,
+        1.9171725557354706,
+        1.893750754374897,
+        1.8297697858220237,
+        1.8145531737218001,
+        1.7989796011844623,
+        1.7953355275079625
+      ],
+      "evaluations": 374
+    },
+    {
+      "theta": 0.03,
+      "replicate": 0,
+      "support": 15251,
+      "initial_excess": 0.005857455078506615,
+      "final_excess": 0.006274465925488887,
+      "initial": {
+        "strain": 1.617253038528275,
+        "positive_vertices": 489,
+        "negative_vertices": 463,
+        "min_spacing_over_theta": 0.3188196086158881,
+        "cover_radius_over_theta": 1.1744178075529665
+      },
+      "final": {
+        "strain": 1.4715795022366644,
+        "positive_vertices": 402,
+        "negative_vertices": 380,
+        "min_spacing_over_theta": 0.2501790630206709,
+        "cover_radius_over_theta": 0.871691078669204
+      },
+      "accepted_strain": [
+        1.617253038528275,
+        1.591375714400134,
+        1.5646147513996518,
+        1.5011592466763404,
+        1.485585528951738,
+        1.4769601119858462,
+        1.4715795022366644
+      ],
+      "evaluations": 336
+    },
+    {
+      "theta": 0.03,
+      "replicate": 1,
+      "support": 15263,
+      "initial_excess": 0.005973833296213912,
+      "final_excess": 0.004362616219731538,
+      "initial": {
+        "strain": 1.614581471567703,
+        "positive_vertices": 495,
+        "negative_vertices": 467,
+        "min_spacing_over_theta": 0.30768090994498004,
+        "cover_radius_over_theta": 1.2718351648609503
+      },
+      "final": {
+        "strain": 1.2797309876009875,
+        "positive_vertices": 405,
+        "negative_vertices": 367,
+        "min_spacing_over_theta": 0.2777290078147666,
+        "cover_radius_over_theta": 1.0765621771755651
+      },
+      "accepted_strain": [
+        1.614581471567703,
+        1.5814927491732529,
+        1.566899379047287,
+        1.4491494803189737,
+        1.4423552038829186,
+        1.3598803790412004,
+        1.3499306957143762,
+        1.300893375891231,
+        1.2966929319026044,
+        1.2823035488966008,
+        1.2797309876009875
+      ],
+      "evaluations": 374
+    },
+    {
+      "theta": 0.019,
+      "replicate": 0,
+      "support": 38568,
+      "initial_excess": 0.0044930763733100065,
+      "final_excess": 0.0037789345760457227,
+      "initial": {
+        "strain": 1.2376336474208185,
+        "positive_vertices": 924,
+        "negative_vertices": 885,
+        "min_spacing_over_theta": 0.35312285629898876,
+        "cover_radius_over_theta": 1.1524769821032137
+      },
+      "final": {
+        "strain": 1.0399417831007263,
+        "positive_vertices": 798,
+        "negative_vertices": 756,
+        "min_spacing_over_theta": 0.25640087387021143,
+        "cover_radius_over_theta": 0.9415488584676187
+      },
+      "accepted_strain": [
+        1.2376336474208185,
+        1.2130660358792413,
+        1.176126905825141,
+        1.1671512724884312,
+        1.0990835422201335,
+        1.0899351942231505,
+        1.058369954282053,
+        1.0399417831007263
+      ],
+      "evaluations": 338
+    },
+    {
+      "theta": 0.019,
+      "replicate": 1,
+      "support": 38593,
+      "initial_excess": 0.004597767014414528,
+      "final_excess": 0.004860864355624314,
+      "initial": {
+        "strain": 1.246309736159095,
+        "positive_vertices": 952,
+        "negative_vertices": 914,
+        "min_spacing_over_theta": 0.33896785326363016,
+        "cover_radius_over_theta": 1.143721018206649
+      },
+      "final": {
+        "strain": 1.1376147620247705,
+        "positive_vertices": 826,
+        "negative_vertices": 786,
+        "min_spacing_over_theta": 0.25009278329910845,
+        "cover_radius_over_theta": 0.9400798025080681
+      },
+      "accepted_strain": [
+        1.246309736159095,
+        1.216874439706507,
+        1.1856106926644976,
+        1.1700070937582912,
+        1.1579744567071384,
+        1.1527843817031223,
+        1.1448370942797557,
+        1.1411228071269264,
+        1.1376147620247705
+      ],
+      "evaluations": 374
+    }
+  ]
+}

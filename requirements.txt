@@ -1,0 +1,4 @@
+# Versions used for the numerical and plotting checks.
+numpy==1.23.1
+scipy==1.11.2
+matplotlib==3.5.3

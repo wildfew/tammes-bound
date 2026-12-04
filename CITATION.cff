@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: If you use this work, please cite the preprint.
+title: A power-law improvement of the Tammes bound and coordination defects on curved surfaces
+authors:
+  - family-names: Zhang
+    given-names: Qiwei
+version: 1.0.0
+repository-code: https://github.com/wildfew/tammes-bound
+keywords:
+  - Tammes problem
+  - spherical cap packing
+  - discrete geometry
+  - coordination defects
+  - Delaunay triangulation
+  - Gaussian curvature
+preferred-citation:
+  type: article
+  title: A power-law improvement of the Tammes bound and coordination defects on curved surfaces
+  authors:
+    - family-names: Zhang
+      given-names: Qiwei
+  year: 2026
+  url: https://github.com/wildfew/tammes-bound/releases/tag/v1.0.0

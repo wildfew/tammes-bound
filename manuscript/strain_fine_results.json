@@ -1,0 +1,42 @@
+{
+  "seed": 1947,
+  "replicates": 1,
+  "iterations": 25,
+  "sweeps": 2,
+  "min_spacing_over_theta": 0.25,
+  "max_cover_radius_over_theta": 2.0,
+  "trials": [
+    {
+      "theta": 0.012,
+      "replicate": 0,
+      "support": 97757,
+      "initial_excess": 0.003155909601293694,
+      "final_excess": 0.003723634831606107,
+      "initial": {
+        "strain": 0.8912770317871058,
+        "positive_vertices": 1537,
+        "negative_vertices": 1507,
+        "min_spacing_over_theta": 0.33185261411031025,
+        "cover_radius_over_theta": 1.1895430689548272
+      },
+      "final": {
+        "strain": 0.8603095336075159,
+        "positive_vertices": 1282,
+        "negative_vertices": 1252,
+        "min_spacing_over_theta": 0.2500542463494539,
+        "cover_radius_over_theta": 0.914162658025891
+      },
+      "accepted_strain": [
+        0.8912770317871058,
+        0.8861606564903344,
+        0.880508268671706,
+        0.8788896552401523,
+        0.8701627766702615,
+        0.8682103111715758,
+        0.862846035341139,
+        0.8603095336075159
+      ],
+      "evaluations": 247
+    }
+  ]
+}
